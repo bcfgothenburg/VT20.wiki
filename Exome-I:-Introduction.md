@@ -1,73 +1,32 @@
 _Course: VT20 Bioinformatics in Genomics (SC00027)_
 <hr>
 
-In this section, you will evaluate the quality of the raw sequencing data in comparison
-to the trimmed data.
+**The purpose of this exercise is to introduce you to common tools to 
+asses the quality of a sequencing experiment. 
+You will become familiar with the workflow used to analyze targeted sequencing data 
+as well as its visualization.**
 
-
-## Data quality check (FastQC) 
-
-
-The first thing to do when you receive data is to check its quality. ``FastQC`` is a program
-that generates general statistics from high throughput data (and pipelines). It creates an HTML 
-report. Since we have a lot of samples, it is convenient to 
-merge all the reports and stats files. We can achieve this by using [``MultiQC``](http://multiqc.info/):
-
-    fastqc -o . AS_1_R1_001.fastq.gz
-    fastqc -o . AS_2_R1_001.fastq.gz
-    multiqc .
-	
-Open ``multiqc_report_raw.html`` in your web browser.
-
->Q. How does the sequencing quality looks like? Inspect the different statistics. Is the data worth
-working with? Would you do any trimming on this data?
-
-## QC trimming (FastX) 
-
-
-There are several protocols to follow in order to leave only good quality reads. And it is recommended
-to perform this step even when the data looks fine. [``FastX``](http://hannonlab.cshl.edu/fastx_toolkit/) 
-is a collection of command line tools that pre-process FASTA/FASTQ files. We can generate graphs, remove adapters,
-trim based on quality, etc. In the following command, we will first 
-filter the reads based on quality scores and then we will trim bad 
-quality nucleotides from the end of the read. After this trimming, sequences 
-that are shorter than the minimum length will be discarded:
-
-    gunzip -c AS_1_R1_001.fastq.gz |                              \
-    fastq_quality_filter -q20 -p80 -Q33 -v |                      \
-    fastq_quality_trimmer -t3 -l40 -Q33 -v                        \
-    -o AS_1_R1_001.fastq.trim 
-
-    gunzip -c AS_1_R2_001.fastq.gz |                              \
-    fastq_quality_filter -q20 -p80 -Q33 -v |                      \
-    fastq_quality_trimmer -t3 -l40 -Q33 -v                        \
-    -o AS_1_R2_001.fastq.trim 
-
-Try to understand the command line, the following information can help you:
-
-```	
-     -Q 33 indicates that the quality is as in the Sanger FASTQ format
-     -q is the minimum quality score to keep
-     -p is the minimum percent of bases that must have -q
-     -t quality threshold, nts with lower quality will be trimmed from the end of the seq
-     -l minimum length of the read
-```
-After any kind of trimming it is important to generate QC plots for comparison 
-purposes:
-
-    fastqc -o . AS_1_R1_001.fastq.trim
-    fastqc -o . AS_2_R1_001.fastq.trim
-    multiqc .
-
-Open the report file from the trimmed data ``multiqc_report_trim.html``.
-
-
->Q. Is there any improvement on the data quality after filtering?. How many sequences were removed?
-What other trimming strategies would be suitable for any sequencing data? 
+>Your task is to identify possible disease causing mutation for two patients with Alpers syndrome. <br>Write a report where you shortly describe the different steps taken to identify the mutations, include details you may consider important. At the end of the report, list your candidate genes and outline how you ended up with such list.
+>>Answers to marked questions with a 'Q', are for you to explore different output files, you do not need to include them in the report
 
 ***
-### Next: [Exome III: Mapping to a reference genome](https://github.com/bcfgothenburg/VT20/wiki/Exome-III:-Mapping-to-a-reference-genome)
-### Previous: [Exome I: Introduction](https://github.com/bcfgothenburg/VT20/wiki/Exome-I:-Introduction)
+<p  align="center">
+<img src="https://github.com/bcfgothenburg/VT18/blob/master/mutation.PNG" width="80%"></p>
+
+***
+
+_Due to limit in time, you won't be running some analysis, but rather interpreting the results. These analyses can be performed using a web server (Galaxy, for instance), where you can choose an array of tools to produce the same output files you will be provided with. Throughout the practical, we include the command lines we have used in a linux environment to generate the output files._
+
+
+## The Data
+
+Our data involves exome sequencing data from two affected individuals with Alpers syndrome (which is a progressive neurodegenerative disorder) and one control sample from a healthy individual.
+You can find the article [here](http://onlinelibrary.wiley.com/doi/10.1002/mgg3.115/full).
+
+
+***
+### Next: [Exome II: QC and trimming](https://github.com/bcfgothenburg/VT20/wiki/Exome-II:-QC-and-trimming)
+### Home: [Bioinformatics in Genomics](https://github.com/bcfgothenburg/VT20/wiki/Bioinformatics-in-Genomics)
 ***
 
 _Developed by Marcela Dávila, 2010._
