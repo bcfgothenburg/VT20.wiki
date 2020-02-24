@@ -44,7 +44,7 @@ Leta i vänster kanten efter ``“Cons 100 Verts”``.
 
 > Q8. Kan du säga vilken del av genen som är mest lik, d.v.s. konserverad mellan arter?
 
-### NGS - mutation identification
+### NGS - Identifiera Mutationerna
 
 Blod ifrån en individ med Alpers syndrom var sekvenserad för att identifiera mutationen/mutationerna skyldiga till sjukdomen. Efter att ha analyserat datan, forskarna kom fram till en lista med mutationer i VCF formatet. Ladda ner filen: [Alpers.zip](https://github.com/bcfgothenburg/VT20/blob/master/Alpers.zip), unzippa den och öppna den i excel. 
 
