@@ -50,15 +50,15 @@ Blod ifrån en individ med Alpers syndrom var sekvenserad för att identifiera m
 
 Raderna som startar med ``##`` är HEADERN. 
 
-Some statistics are displayed for each predicted variant, their explanation can be found at the ``##FORMAT`` or ``##INFO`` lines.
+Lite statistik är visualiserade för varje predikterad variant, förklaringen för denna statistiken hittar man i ``##FORMAT`` eller ``##INFO`` raderna.
 
->Q9. What does ``DP`` stand for and what does it mean?
+>Q9. Vad står ``DP`` för och vad betyder den?
 
-When the variants were predicted, as a quality step they are flagged according to different parameters. These filters can be found in the ``##FILTER`` lines.
+När varianterna blivit predikterade har en flagga rörande kvaliteten för varianten lagts till. Dessa filter kan hittas i ``##FILTER`` raderna.
 
->Q10. If a mutation has been labeled as ``LowDP``, how many "reads" do you expect that mutation to have?
+>Q10. Om mutationen har flaggats för ``LowDP``, hur många "reads" kan du då förvänta dig att varianten har? 
 
-Now let's reformat the file so we can identify the disease causing mutation(s).
+Låt oss nu reformatera filen så att vi kan identifiera varianter som ger sjukdomen. 
 
 1) In ``Column J`` we have information about the Genotype (GT), Allele Depth (AD), Depth (DP), Genotype quality (GQ) and a quality score (PL). As you can see, these are separated by ``:``. 
 
