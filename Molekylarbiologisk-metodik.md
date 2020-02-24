@@ -83,21 +83,21 @@ Låt oss nu reformatera filen så att vi kan identifiera varianter som ger sjukd
    * Ändra kolumnerna ``SYMBOL``, ``EXON`` och ``INTRON`` till ``Text``. 
    * Tryck på ``Slutför``
 
-3) Välj hela raden som startar med ``#CHROM`` och tryck på "funnel" icon in the Toolbar: <img src="https://github.com/bcfgothenburg/VT20/blob/master/funnel.png" height="3%" width="3%">
+3) Välj hela raden som startar med ``#CHROM`` och tryck på "funnel" icon i the Toolbar: <img src="https://github.com/bcfgothenburg/VT20/blob/master/funnel.png" height="3%" width="3%"> Tryck på filtrera. 
 
-Filter your variants to identify disease causing candidates. Remember that we are looking for mutations that:
+Filtrera dina varianter för att identifiera mutationer som kan orsaka sjukdomen. Kom ihåg att vi letar efter mutationer som är: 
 
-* are statistically significant (QUAL column)
-* are highly covered (depth column)
-* are within a protein coding gene (BIOTYPE column)
-* cause a change in the protein sequence (CONSEQUENCE or AMINO_ACIDS columns), and
-* which aminoacid change is damaging to the protein (SIFT and PPOLYPHEN columns)
+* Statistiskt signifikanta (QUAL kolumn)
+* Har högt coverage (depth kolumn)
+* Är inom en protein kodande gen (BIOTYPE kolumn)
+* Ger en förändring i protein sekvensen (CONSEQUENCE eller AMINO_ACIDS kolumnerna), och
+* Är en aminosyraförändring som är skadande för proteinet (SIFT och PPOLYPHEN kolumnerna)
 
-You also need to know that this is a recessive disease (genotype column)
+Du behöver också veta att detta är en recessiv sjukdom (genotype kolumn) 
 
->Q11. Which are your candidate genes?
+>Q11. Vilka är dina kandidat gener?
 
->Q12. How would you narrow down your list even further?
+>Q12. Hur skulle du kunna få ner antalet på din lista ännu mer?
 
 
 <!--
