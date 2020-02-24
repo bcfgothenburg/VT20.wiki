@@ -60,14 +60,14 @@ När varianterna blivit predikterade har en flagga rörande kvaliteten för vari
 
 Låt oss nu reformatera filen så att vi kan identifiera varianter som ger sjukdomen. 
 
-1) In ``Column J`` we have information about the Genotype (GT), Allele Depth (AD), Depth (DP), Genotype quality (GQ) and a quality score (PL). As you can see, these are separated by ``:``. 
+1) I ``Kolumn J`` har vi informationen om Genotypen (GT), Allele Djup (AD), Djup (DP), Genotyp Kvalitet (GQ) och en kvalitetspoäng (PL). Som du kan se är dessa separerade med ``:``. 
 
-   * Select the data of ``Column J``
-   * Go to ``Data -> Text to Columns``
-   * Select ``Delimited``
-   * Tick ``Other`` and type `:`, click ``Next``
-   * Make sure the first column is selected (you can see it in black), and select ``Text``
-   * Click ``Finish``
+   * välj datan för ``Kolumn J``
+   * Gå till ``Data -> Text till kolumner``
+   * Välj ``Avgränsade fält``
+   * Ticka för ``Annan`` och skriv `:`, Tryck på ``Nästa``
+   * Se till att välja första kolumnen (du ser den i svart), och välj ``Text``
+   * Tryck på ``Slutför``
 
    Now that the data has been separated, modify/add titles so it looks like this:
 
