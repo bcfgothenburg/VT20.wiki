@@ -46,9 +46,9 @@ Leta i vänster kanten efter ``“Cons 100 Verts”``.
 
 ### NGS - mutation identification
 
-Blood from an individual with Alpers syndrome (a progressive neurodegenerative disorder) was sequenced to identify the mutation(s) repsonsible(s) for the disease. After analyzing the data, researchers ended up with a list of mutations in VCF format. Download the file: [Alpers.zip](https://github.com/bcfgothenburg/VT20/blob/master/Alpers.zip), unzip it and open it in Excel.
+Blod ifrån en individ med Alpers syndrom var sekvenserad för att identifiera mutationen/mutationerna skyldiga till sjukdomen. Efter att ha analyserat datan, forskarna kom fram till en lista med mutationer i VCF formatet. Ladda ner filen: [Alpers.zip](https://github.com/bcfgothenburg/VT20/blob/master/Alpers.zip), unzippa den och öppna den i excel. 
 
-Lines starting with ``##`` are the HEADER. 
+Raderna som startar med ``##`` är HEADERN. 
 
 Some statistics are displayed for each predicted variant, their explanation can be found at the ``##FORMAT`` or ``##INFO`` lines.
 
