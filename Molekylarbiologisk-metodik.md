@@ -62,28 +62,28 @@ Låt oss nu reformatera filen så att vi kan identifiera varianter som ger sjukd
 
 1) I ``Kolumn J`` har vi informationen om Genotypen (GT), Allele Djup (AD), Djup (DP), Genotyp Kvalitet (GQ) och en kvalitetspoäng (PL). Som du kan se är dessa separerade med ``:``. 
 
-   * välj datan för ``Kolumn J``
+   * Välj datan för ``Kolumn J``
    * Gå till ``Data -> Text till kolumner``
    * Välj ``Avgränsade fält``
    * Ticka för ``Annan`` och skriv `:`, Tryck på ``Nästa``
    * Se till att välja första kolumnen (du ser den i svart), och välj ``Text``
    * Tryck på ``Slutför``
 
-   Now that the data has been separated, modify/add titles so it looks like this:
+   Nu när datan har blivit separerad, modifiera/lägg till titlar så att tabellen ser ut som följande. 
 
       <img src="https://github.com/bcfgothenburg/VT20/blob/master/titles.png"  height="50%" width="50%"><br>
 
-2) In ``Column H`` we have annotation information about the variants, such as: Gene, aminoacid change and impact, etc. These are separated by ``|``.
+2) I ``Kolumn H`` har vi annotaterings-information om varianterna, som: gene, aminoacid change and impact, osv. Dessa är separerade med ``|``.
 
-   * Copy ``Column H`` to ``Column O``
-   * Select the data of ``Column O``
-   * Go to ``Data -> Text to Columns``
-   * Select ``Delimited``
-   * Tick ``Other`` and type `|`, click ``Next``
-   * Change the columns ``SYMBOL``, ``EXON`` and ``INTRON`` to ``Text``. 
-   * Click ``Finish``
+   * Kopiera ``Kolumn H`` till ``Kolumn O``
+   * Välj datan för ``Kolumn O``
+   * Gå till ``Data -> Text till kolumner``
+   * Välj ``Avgränsade fält``
+   * Ticka för ``Annan`` och skriv `|`, Tryck på ``Nästa``
+   * Ändra kolumnerna ``SYMBOL``, ``EXON`` och ``INTRON`` till ``Text``. 
+   * Tryck på ``Slutför``
 
-3) Select the entire row that starts with ``#CHROM`` and click on the "funnel" icon in the Toolbar: <img src="https://github.com/bcfgothenburg/VT20/blob/master/funnel.png" height="3%" width="3%">
+3) Välj hela raden som startar med ``#CHROM`` och tryck på "funnel" icon in the Toolbar: <img src="https://github.com/bcfgothenburg/VT20/blob/master/funnel.png" height="3%" width="3%">
 
 Filter your variants to identify disease causing candidates. Remember that we are looking for mutations that:
 
