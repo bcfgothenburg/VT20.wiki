@@ -83,7 +83,7 @@ Låt oss nu reformatera filen så att vi kan identifiera varianter som ger sjukd
    * Ändra kolumnerna ``SYMBOL``, ``EXON`` och ``INTRON`` till ``Text``. 
    * Tryck på ``Slutför``
 
-3) Välj hela raden som startar med ``#CHROM`` och tryck på "funnel" icon i the Toolbar: <img src="https://github.com/bcfgothenburg/VT20/blob/master/funnel.png" height="3%" width="3%"> Tryck på filtrera. 
+3) Välj hela raden som startar med ``#CHROM`` och tryck på "funnel" ikonen i Toolbar: <img src="https://github.com/bcfgothenburg/VT20/blob/master/funnel.png" height="3%" width="3%"> Tryck på filtrera. 
 
 Filtrera dina varianter för att identifiera mutationer som kan orsaka sjukdomen. Kom ihåg att vi letar efter mutationer som är: 
 
