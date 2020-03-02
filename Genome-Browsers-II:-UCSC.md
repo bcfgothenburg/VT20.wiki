@@ -3,7 +3,8 @@ _Course: VT20 Bioinformatics in Genomics (SC00027)_
 
 **The purpose of these exercises is to introduce a web-based system for accessing genome information and other molecular biology data, the  UCSC Genome Browser.**
 
-*Provide answers to questions that are indicated in italics and marked with 'Q'.*
+
+>Provide answers to questions that are marked with 'Q'.
    
 
 Here we will examine the blood coagulation Factor IX, which is associated with the bleeding disease: Hemophilia B. The same gene we explored at NCBI.
