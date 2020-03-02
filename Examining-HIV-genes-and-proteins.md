@@ -77,7 +77,7 @@ Acquired Immune Deficiency Syndrome (AIDS) is caused by two closely related vari
 To identify similar proteins in other organisms we use BLAST, which you can reach at [NCBI](https://blast.ncbi.nlm.nih.gov/Blast.cgi).
 
 Use the ``rev_prot.fa`` (the reverse transcriptase in HIV) and use it as query
- at the NCBI BLAST. Select ``Swissprot`` as database and run. Once it finished, click on``Formatting options``, select ``Old View``, tick ``NCBI-gi``and ``Reformat``.
+ at the NCBI BLAST. Select ``Swissprot`` as database and run. 
 
 You should find numerous hits that correspond to REV proteins from different HIV-1 isolates, that have good e-values (e-values smaller than 0.001). Compare some of this hits to the ones that have e-values greater than 0.001.
 
