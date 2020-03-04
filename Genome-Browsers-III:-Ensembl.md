@@ -48,14 +48,14 @@ Then click on ``Protein`` to the left. Scroll down.
 Now let's do some data mining. We will identify what genes are found in the sheep, ``Ovis aries``, 
 that are orthologues to human coding genes related to coagulation.
 
-Go to [BioMart](http://www.ensembl.org/biomart)
+Go to [BioMart](http://www.ensembl.org/biomart/martview/5ac9b47cf3ebe667be370e92839a6277)
 
 First, let's identify the human coding genes that are related to coagulation. Select the following:
 
- * Database : Ensembl Genes 95
- * Dataset : Human genes
+ * Database : Ensembl Genes 99
+ * Dataset : Human genes (GRCh38.p13)
  
-On your left click on ``Filters``. Select only protein coding genes: ``Gene -> Gene type -> protein_coding``.
+On your left click on ``Filters``. Select only protein coding genes: ``Gene -> Gene type -> protein_coding``. **Find the text by scrolling through the window**. 
 And then under ``Gene Ontology`` select ``GO Term Name`` and type ``coagulation``, this will restrict
 our genes to those that are somehow involved in the coagulation process.
 
@@ -69,7 +69,7 @@ Click on ``Count``  at the top of the page.
 By clicking on the results you will see the list of genes, and we can corroborate that they are involved in coagulation
 by reading the GO term definition.
 
-Now, let's extract the sheep ortologues of these genes. Click on ``filters MULTI SPECIES COMPARISONS -> Homologue filters -> Orthologues Sheep Genes.`` Then click ``Attributes -> Homologues -> ORTHOLOGUES`` and select ``Sheep gene name, Chromosome, Start, End and Orthology confidence.`` Count and Get the results.
+Now, let's extract the sheep ortologues of these genes. Click on ``Filters -> MULTI SPECIES COMPARISONS -> Homologue filters -> Orthologous Sheep Genes``. **Find the text by scrolling through the window**. Then click ``Attributes -> Homologues -> ORTHOLOGUES [P-T]`` and select ``Sheep gene name, Sheep chromosome/scaffold name, Sheep chromosome/scaffold start (bp), Sheep chromosome/scaffold end (bp)`` and ``Sheep orthology confidence [0 low, 1 high]``. Count and Get the results.
 
 >Q11. How many genes did you find that were orthologues?
 
