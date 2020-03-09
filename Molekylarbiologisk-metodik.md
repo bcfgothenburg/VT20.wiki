@@ -95,9 +95,9 @@ Filtrera dina varianter för att identifiera mutationer som kan orsaka sjukdomen
 
 Du behöver också veta att detta är en recessiv sjukdom (genotype kolumn) 
 
->Q11. POLG är en välkänd gen som är kopplad till Alpers syndrom, finns den med i listan på dina filtrerade gener?
+>Q11. [POLG](https://onlinelibrary.wiley.com/doi/full/10.1002/ana.20079) är en välkänd gen som är kopplad till Alpers syndrom, finns den med i listan på dina filtrerade gener?
 
->Q12. NARS2 är en annan gen kopplad till sjukdomen, finns den med i din lista?
+>Q12. [NARS2](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4299715/) är en annan gen kopplad till sjukdomen, finns den med i din lista?
 
 
 <!--
