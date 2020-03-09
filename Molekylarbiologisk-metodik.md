@@ -87,7 +87,7 @@ Låt oss nu reformatera filen så att vi kan identifiera varianter som ger sjukd
 
 Filtrera dina varianter för att identifiera mutationer som kan orsaka sjukdomen. Kom ihåg att vi letar efter mutationer som är: 
 
-* Statistiskt signifikanta (QUAL kolumn)
+* Passerar filter (FILTER kolumn)
 * Har högt coverage (depth kolumn)
 * Är inom en protein kodande gen (BIOTYPE kolumn)
 * Ger en förändring i protein sekvensen (CONSEQUENCE eller AMINO_ACIDS kolumnerna), och
