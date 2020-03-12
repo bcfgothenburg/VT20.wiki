@@ -202,7 +202,7 @@ head(res_ann)
  
 [Here](https://bioconductor.org/packages/release/bioc/vignettes/biomaRt/inst/doc/biomaRt.html) you can find more information on how to use the ``biomaRt`` package.
 
-In case you have issues with biomaRt you can use the package AnnotationDbi instead 
+In case you have issues with biomaRt you can use the package AnnotationDbi instead:
 
 ```r
 
