@@ -202,6 +202,21 @@ head(res_ann)
  
 [Here](https://bioconductor.org/packages/release/bioc/vignettes/biomaRt/inst/doc/biomaRt.html) you can find more information on how to use the ``biomaRt`` package.
 
+In case you have issues with biomaRt you can use the package AnnotationDbi instead 
+
+```r
+
+library(AnnotationDbi)
+if (!requireNamespace("BiocManager", quietly = TRUE))
+    install.packages("BiocManager")
+BiocManager::install("org.Hs.eg.db")
+library(org.Hs.eg.db)
+
+res$symbol<-mapIds(org.Hs.eg.db, keys = row.names(res), column = "SYMBOL", keytype = "ENSEMBL")
+res_ann<-res
+head(res_ann)
+
+```
 
 Now let's save our results to a text file. This file will used later on for the the GO and pathway analyses:
 
