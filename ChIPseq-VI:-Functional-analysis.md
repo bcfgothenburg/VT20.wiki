@@ -15,12 +15,9 @@ From the peak file, ``XXX.macs2_peaks.narrowPeak``, filter the peaks so you have
 * Select ``Single nearest gene`` within ``2500`` kb
 * ``Submit``
 
-As you can see ``GREAT`` annotates the regions with GO terms, different Phenotypes, etc. To get the gene annotation for our peaks, under ``Job Description`` click on ``View all genomic region-gene associations``. Save the ``Gene -> genomics regions association table``.
+As you can see ``GREAT`` annotates the regions with GO terms, different Phenotypes, etc. To get the gene annotation for our peaks, under ``Job Description`` click on ``View all genomic region-gene associations``. Save the ``Gene -> genomics regions association table``. Inspect the table.
 
-Now that you have the targeted genes. Perform a functional analysis using any of the tools we have used during the course ([GOrilla](http://cbl-gorilla.cs.technion.ac.il/), [David](https://david.ncifcrf.gov/), [IPA](https://www.qiagenbioinformatics.com/product-login/) or [Enrichr](http://amp.pharm.mssm.edu/Enrichr/)).
-
-
->Q. What are your conclusions from this analysis? What kind of pathways are significant? Do these correspond to the function of CTCF?
+>Q. What are your conclusions from this analysis? 
 
 ### Well done! now you have the general workflow to identify protein binding sites!
 
