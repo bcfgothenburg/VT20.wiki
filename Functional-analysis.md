@@ -26,13 +26,12 @@ Now go to [BioGRID](https://thebiogrid.org) and check the two genes again.
 
 > Q. Why do you think there is a difference? Make network graphs and download.
 
-Now look at [String](https://string-db.org). Note that here edges do not necessarily mean that proteins physically bind to each other. Note also that all interactions may not be shown. Go to settings and change max number of interactors to show to 20.
+Now look at [String](https://string-db.org). Note that here edges do not necessarily mean that proteins physically bind to each other. Note also that all interactions may not be shown. Go to settings and change max number of interactors to show to 20. You can check the color coding under legends to see what kind of interactions there are in the graph. 
 
->Q. Can you find the interactor TP53 for your most significant gene? If so click on legend and check what type of edges you have for this interaction?
 
-In String you can upload more than one protein at once. Try to up-load the 20 most significant genes.
+In String you can also upload more than one protein at once. Try to up-load the 20 most significant genes.
 
->Q. Do any of the proteins physically interact?
+>Q. Are any of the proteins known to physically interact e.g. color of edge for "from curated databases" or "experimentally determined"?
 
 ***
 <p  align="center">
