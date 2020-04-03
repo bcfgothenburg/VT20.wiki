@@ -1,5 +1,5 @@
 * [ggplot basics](https://github.com/bcfgothenburg/VT20/wiki/Visualization-I:-ggplot-basics) 
-* [Histograms & Scatterplots](https://github.com/bcfgothenburg/VT20/wiki/Visualization-II:-hist-scatter) 
+* [Histograms & Scatterplots](https://github.com/bcfgothenburg/VT20/wiki/Visualization-II:-histograms-and-scatterplots) 
 * [Barplots & boxplots](https://github.com/bcfgothenburg/VT20/wiki/Visualization-III:-bar-box-plots) 
 * [Heat Maps](https://github.com/bcfgothenburg/VT20/wiki/Visualization-IV:-Heat-Maps) 
 * [Principal Component Analysis (PCA)](https://github.com/bcfgothenburg/VT20/wiki/Visualization-V:-PCA) 
