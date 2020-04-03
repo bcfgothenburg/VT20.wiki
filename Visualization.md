@@ -8,4 +8,4 @@
 ***
 ### Home: [R programming](https://github.com/bcfgothenburg/VT20/wiki/R-programming) 
 ***
-_Developed by Maria Nethander & Malin Östensson_
+_Developed by Maria Nethander (2019) & Malin Östensson (2020)_
