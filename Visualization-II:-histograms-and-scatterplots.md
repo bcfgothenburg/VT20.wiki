@@ -17,3 +17,7 @@
 8. Next, color the points by if the subjects have diabetes or not.
     1. Now instead of color by diabetes status, make the plot with facets 
 
+***
+### Next: [Barplots & boxplots](https://github.com/bcfgothenburg/VT20/wiki/Visualization-III:-barplots-and-boxplots) 
+### Prev: [ggplot basics](https://github.com/bcfgothenburg/VT20/wiki/Visualization-I:-ggplot-basics) 
+### Home: [R programming](https://github.com/bcfgothenburg/VT20/wiki/R-programming) 
