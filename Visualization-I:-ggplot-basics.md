@@ -21,5 +21,5 @@ what is created by this line of code?
 a. Now add aesthetics for `glucose` for x and `pressure` for y, what changed?
 
 ***
-### Next: [Histograms](https://github.com/bcfgothenburg/VT19/wiki/Visualization-II:-Low-level-functions)  
-### Home: [R programming fundamentals](https://github.com/bcfgothenburg/VT19/wiki/R-programming-fundamentals) 
+### Next: [Histograms & Scatterplots](https://github.com/bcfgothenburg/VT20/wiki/Visualization-II:-hist-scatter)  
+### Home: [R programming](https://github.com/bcfgothenburg/VT20/wiki/R-programming) 
