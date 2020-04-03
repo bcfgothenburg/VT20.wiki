@@ -18,4 +18,4 @@ ggplot(PimaIndiansDiabetes2)
 
 what is created by this line of code?
 
-    a. Now add aesthetics for `glucose` for x and `pressure` for y, what changed?
+a. Now add aesthetics for `glucose` for x and `pressure` for y, what changed?
