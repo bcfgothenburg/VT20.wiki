@@ -1,8 +1,8 @@
-1. In your script, create a vector with the numbers 1, 2, … , 10 and assign it to the variable `x`.  
+1. In your notebook, insert a new R code chunk where you create a vector with the numbers 1, 2, … , 10 and assign it to the variable `x`.  
 
-2. Pick out the five first elements in `x` and assign them to the variable `x1`. 
+2. Select the five first elements in `x` and assign them to the variable `x1`. 
 
-3. Pick out the five last elements in x and assign them to the variable `x2`.
+3. Select the five last elements in x and assign them to the variable `x2`.
 
 4. Calculate the sum of `x1` and `x2`. What did you get?
 
