@@ -17,6 +17,6 @@ You can use a likelihood ratio test to test if the updated model is significantl
 
 
 ***
-### Next: [Survival](https://github.com/bcfgothenburg/VT20/wiki/Statistics-VI:-Survival)
+### Next: [Survival Analysis](https://github.com/bcfgothenburg/VT20/wiki/Statistics-VI:-Survival-Analysis)
 ### Prev: [Linear Regression](https://github.com/bcfgothenburg/VT20/wiki/Statistics-IV:-Linear-Regression) 
 ### Home: [R programming](https://github.com/bcfgothenburg/VT20/wiki/R-programming) 
