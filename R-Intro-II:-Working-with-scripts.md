@@ -25,4 +25,4 @@
 ***
 ### Next: [Vectors](https://github.com/bcfgothenburg/VT20/wiki/R-Intro-III:-Vectors) 
 ### Previous: [Getting Started](https://github.com/bcfgothenburg/VT20/wiki/R-Intro-I:-Getting-Started)  
-### Home: [R programming fundamentals](https://github.com/bcfgothenburg/VT20/wiki/R-programming) 
+### Home: [R programming](https://github.com/bcfgothenburg/VT20/wiki/R-programming) 
