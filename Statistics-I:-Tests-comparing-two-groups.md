@@ -35,5 +35,5 @@ either a t-test or a wilcoxon test. Test if the length of odotoblasts are equal 
    Hint: You can use the formula `my_data$len ~ my_data$supp` within the test function.
 
 ***
-### Next: [ANOVA](https://github.com/bcfgothenburg/VT19/wiki/Statistics-II:-ANOVA) 
-### Home: [R programming fundamentals](https://github.com/bcfgothenburg/VT19/wiki/R-programming-fundamentals) 
+### Next: [ANOVA](https://github.com/bcfgothenburg/VT20/wiki/Statistics-II:-ANOVA) 
+### Home: [R programming](https://github.com/bcfgothenburg/VT20/wiki/R-programming) 
