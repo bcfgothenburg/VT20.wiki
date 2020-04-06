@@ -9,3 +9,5 @@ Examination for the course:
   * [Examination Week 3](https://github.com/bcfgothenburg/VT20/wiki/Examination-Week-3) 
   * [Examination Week 4](https://github.com/bcfgothenburg/VT20/wiki/Examination-Week-4) 
 
+***
+### Home: [R programming](https://github.com/bcfgothenburg/VT20/wiki/R-programming) 
