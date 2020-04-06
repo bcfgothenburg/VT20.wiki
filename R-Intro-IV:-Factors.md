@@ -1,4 +1,4 @@
-1. Create two vectors, `measure` and `type`, of length 10 using the following code
+1. Insert a new R code chunk where you create two vectors, `measure` and `type`, of length 10 using the following code
 
     ```
     measure <- sample(1:3, 10, replace=T)
