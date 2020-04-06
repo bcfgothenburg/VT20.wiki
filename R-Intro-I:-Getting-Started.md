@@ -6,4 +6,4 @@
 
 ***
 ### Next: [Working with scripts](https://github.com/bcfgothenburg/VT20/wiki/R-Intro-II:-Working-with-scripts) 
-### Home: [R programming fundamentals](https://github.com/bcfgothenburg/VT20/wiki/R-programming) 
+### Home: [R programming](https://github.com/bcfgothenburg/VT20/wiki/R-programming) 
