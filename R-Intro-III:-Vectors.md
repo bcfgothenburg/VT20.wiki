@@ -33,7 +33,7 @@
 
     What do you think the result is? Which operation has the highest priority? How can you write this so that the result equals 9?
 
-7. Before you move to the next exercise we encourage you to write some notes related to your code. That is, write some text either above ore below the code chunk, explaining what's in the chunk.
+
 
 
 ***
