@@ -1,5 +1,3 @@
-## This exercise is for RStudio only
-
 1. Open an R notebook (File -> New File -> R Notebook). 
 
    In an R Notebook you can write comments and instructions to your code just as ordinary text. You should *not* use the '#' character in front since this character now is used to make something a header. For this course it is enough to write simple text, but if you want to use headers, bold/italc, lists, links etc. you need to use the R Markdown language. You can find some information on this page:[github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet](https://github.com/adam-p/markdown-here/wiki/Markdown-Cheatsheet)
