@@ -36,5 +36,5 @@
 
 ***
 ### Next: [Factors](https://github.com/bcfgothenburg/VT20/wiki/R-Intro-IV:-Factors) 
-### Previous: [Working with scripts](https://github.com/bcfgothenburg/VT20/wiki/R-Intro-II:-Working-with-scripts)  
+### Previous: [Working with R Notebooks](https://github.com/bcfgothenburg/VT20/wiki/R-Intro-II:-Working-with-R-Notebooks)  
 ### Home: [R programming](https://github.com/bcfgothenburg/VT20/wiki/R-programming) 
