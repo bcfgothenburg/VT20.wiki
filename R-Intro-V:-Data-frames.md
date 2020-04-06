@@ -1,4 +1,4 @@
-1. We will continue with the vectors `type` and `measure` from the previous task. Create a data frame called `mydata` with these two vectors as columns. You can use the function `data.frame()`.
+1. We will continue with the vectors `type` and `measure` from the previous task. In a new code chunk: Create a data frame called `mydata` with these two vectors as columns. You can use the function `data.frame()`. 
 
 2. Use the functions 
     1. `head()`,
