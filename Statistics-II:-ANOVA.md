@@ -4,16 +4,23 @@ different doses.
 
 1. Make a boxplot of the variable `len` in the dataframe `my_data`, use the variable `dose` as grouping variable.
 
-2.  We are going to make a one-way anova with `dose` as independent variable. Since `dose` is a numerical variable we need to specify to the ANOVA function that it should be a factor variable. This can be done within the formula: `my_data$len ~ factor(my_data$dose)`.
 
-   Use the `aov()` function to do the ANOVA and assign the results into a variable. Use the `summary()` function to look at the results.   
+### One-way ANOVA
+
+2.  We are going to make a one-way anova with `dose` as independent variable. Since `dose` is a numerical variable we need to specify to the ANOVA function that it should be a factor variable. This can be done within the formula: `len ~ factor(dose)`.
+
+    Use the `aov()` function to do the ANOVA and assign the results into a variable. Use the `summary()` function to look at the results.   
 
 3. Is there a significant difference between on tooth length based on the dose?
+
+### Two-way ANOVA
 
 4. Now add the `supp` variable to the model in the ANOVA to make it a 2-way ANOVA. What do you observe now? 
 
 5. Next, we will also add an interaction between supplement type and dose
 in the ANOVA. Is there a significant interaction between the dose and the supplement type?
+
+### Post ANOVA
 
 From the ANOVA above we know that there is a difference in odotoblast length based on the dose and the supplement type. The significant interaction indicates that the associations might differ between the groups. From the ANOVA we can't determine where the possible difference occurs.
   
