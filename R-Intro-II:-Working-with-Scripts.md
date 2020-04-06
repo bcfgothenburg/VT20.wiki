@@ -1,6 +1,6 @@
 1. Open a new R script (File->New file->R script) and save it in a suitable folder. It is a good idea to save it using an “.R” ending, so you know that it is R code in the file. Also, using spaces in file names may cause you trouble later on, so try to use “_” instead. 
 
-    All work you want to save you should do in this file. Then you can go back later on to see what you did. You can use `#` to write comments to your code. Commenting your code will make it easier to read or to remember what the code does. Anything written on a line after `#` will be disregarded when running the code.
+    All code you want to save should be written into scripts like this or, as we will see later, into other types of R files. Then you can go back later on to see what you did. In a script you can use `#` to write comments to your code. Commenting your code will make it easier to read or to remember what the code does. Anything written on a line after `#` will be disregarded when running the code.
 
 2. Type the same simple expression as before (e.g. 1+2) into your new file. You can run a line by placing the cursor on the line and then 
     1. either click the “Run” button in the top left corner of the editor, 
