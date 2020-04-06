@@ -12,6 +12,8 @@
 
 5. Run the code either using the play button in the top right corner of the chunk, or the run button in the top right corner of the editor.
 
+7. From now on: Before you move to the next exercise we encourage you to write some notes related to your code in the current exercise. That is, write some text either above ore below the code chunk, explaining what's in the chunk. This will help you to remember what the code does, if you like to go back later on.
+
 
 ***
 ### Next: [Vectors](https://github.com/bcfgothenburg/VT20/wiki/R-Intro-III:-Vectors) 
