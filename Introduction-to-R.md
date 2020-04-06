@@ -1,5 +1,6 @@
 * [Getting Started](https://github.com/bcfgothenburg/VT20/wiki/R-Intro-I:-Getting-Started) 
 * [Working with scripts](https://github.com/bcfgothenburg/VT20/wiki/R-Intro-II:-Working-with-scripts) 
+* [Working with R Notebooks](https://github.com/bcfgothenburg/VT20/wiki/R-Intro-II:-Working-with-R-Notebooks) 
 * [Vectors](https://github.com/bcfgothenburg/VT20/wiki/R-Intro-III:-Vectors) 
 * [Factors](https://github.com/bcfgothenburg/VT20/wiki/R-Intro-IV:-Factors) 
 * [Data frames](https://github.com/bcfgothenburg/VT20/wiki/R-Intro-V:-Data-frames) 
