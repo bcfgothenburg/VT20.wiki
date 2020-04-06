@@ -23,6 +23,6 @@
 
 
 ***
-### Next: [Vectors](https://github.com/bcfgothenburg/VT20/wiki/R-Intro-III:-Vectors) 
+### Next: [Working with R Notebooks](https://github.com/bcfgothenburg/VT20/wiki/R-Intro-II:-Working-with-R-Notebooks) 
 ### Previous: [Getting Started](https://github.com/bcfgothenburg/VT20/wiki/R-Intro-I:-Getting-Started)  
 ### Home: [R programming](https://github.com/bcfgothenburg/VT20/wiki/R-programming) 
