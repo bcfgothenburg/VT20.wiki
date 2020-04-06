@@ -1,4 +1,4 @@
-1. We will now print `mydata_out`  to a tab separated text file using the `write.table()` function. Play around with the arguments
+1. We will now print `mydata_out`  to a tab separated text file using the `write.table()` function. Insert a new R code chunk and play around with the arguments
     1. `col.names`
     2. `row.names`
     3. `quote`
