@@ -31,3 +31,15 @@ SL <- ...
 PW <- ...
 PL <- ...   
 ```
+
+4.  Plot the density function SW using the plot function. Also add the
+    arguments
+    1.  `type = "l"` to plot the density as a line,
+    2.  `xlim = c(0,10)` to be able to fit in also the other density
+        functions,
+    3.  `xlab=""` to not get a label under the x-axis.
+
+5.  Add the density functions SL, PW and PL to the same plot using the
+    `points()` function together with the `type="l"` argument. You can
+    also use the col argument to give the different lines different
+    colors.
