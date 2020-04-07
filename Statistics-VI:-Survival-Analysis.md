@@ -29,14 +29,15 @@ Similarly change:
   - `ecog.ps` (patients´ performance) 1 -> good and
     2 -> bad
 
-
-6. Use the `summary()` function on the data frame again to see the difference you created.
+### Survival response
 
 The variable `futime` contains the survival/follow-up times for the patients and `fustat` contains information about event (1 = event, 0 = censored). In survival analysis the follow-up time together with the event status is the response variable. To do the analyses we need to combine these two variables into a survival object that we can use as response variable in our analyses. The `Surv()` function with time and event variable as arguments creates such an object (note that `Surv` is spelled with capital S). 
 
 7. Use the `Surv()` function with follow-up time and event as arguments. Store this object in a variable named `surv`.
 
 8. A `+` behind survival times indicates censored data points. How many patients are censored?
+
+### Kaplan Meier Plots
 
 A Kaplan Meier plot is good visualization of the survival in the two treatment groups. The Kaplan Meier plot function needs a fitted model to create the plot and we will use a function called `survfit()` to fit the model. Check the help on the `survfit()` function for details.
 
@@ -48,6 +49,8 @@ A Kaplan Meier plot is good visualization of the survival in the two treatment g
 11. To make more fancy Kaplan Meier plots, install and load the `survminer` package. This package has a function called `ggsurvplot` that makes Kaplan Meier plots.
 
 12. Use the `ggsurvplot` function with the object `mod.s1` as first argument. Also add the arguments `data = ovarian` and `pval = TRUE`. Is there any significant difference in survival when comparing the two treatments?
+
+### Cox regression
 
 With KM we can only look at one (factor) variable at the time. To study several variables effect on survival simultaneously we can use Cox Proportional hazard regression.
 
@@ -61,7 +64,7 @@ ovarian$age_group<-factor(ifelse(ovarian$age>=50, "old", "young"),
 
 13. Use the `coxph()` function to make a Cox regression. Let your `surv` object be response and add the predictors `rx`, `resid.ds`, `age_group` and `ecog.ps`. Save this into the variable `mod.s2`. Use the `summary()` function to look at the results. Hazard ratios and their confidence intervals are given as *exp(coef)*,  *lower .95* and *upper .95*. 
 
-9. You can get a nice visualization of the results using the function `ggforest` with `mod.s2` as first argument and `data=ovarian` as additional argument. Was there any significant difference between the two treatment groups? 
+14. You can get a nice visualization of the results using the function `ggforest` with `mod.s2` as first argument and `data=ovarian` as additional argument. Was there any significant difference between the two treatment groups? 
 
 
 ***
