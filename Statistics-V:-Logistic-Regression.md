@@ -11,9 +11,14 @@ For binary outcome we can use logistic regression which can be performed using t
 
 You can use a likelihood ratio test to test if the updated model is significantly better than the previous one. This is done by giving the two fitted models as argument to the `anova()` function, i.e. `anova(m1, m2, test="LRT")`.
 
-4. Make a logistic regression with all variables as predictors. For this you write the formula as `diabetes ~ .`. Name this new model `mod.g3`. Which variables are significant? 
+The output from the `glm()` function gives effect estimates of log odds. Often we prefer to talk about odds ratio. Log odds can be translated to odds ratios as the exponent of log odds. To tranlate the output from the `glm()` function into odds ratios and confidence intervals we can use a function called `tidy()` in the `broom` package. 
 
-5. Compare all 3 models with `anova()`. The p-value for model 3 corresponds to the test if model 3 is better than model 2 as you will see if you use the `anova()` with only model 2 and 3.
+4. Install and load the `broom` package.
+
+5. Open the help file for `tidy()`. You probably need to search for `tidy.glm` as the `tidy()` functions can be applied to outputs from many other statistical functions. You will see that the first argument is a `glm` object. That is the results from the `glm()` function i.e. one of your `mod.g1` or `mod.g2`. To get odds ratios you need to set the `exponentiate` argument to `TRUE`. If you want to calculate the confidence intervals, you need to set the `conf.int` argument to `TRUE` as well.
+
+6. Calculate odds ratios and confidence intervals for your `mod.g2` using the `tidy()` function.
+
 
 
 ***
