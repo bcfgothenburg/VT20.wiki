@@ -19,5 +19,6 @@
     groups and istruments).
 
 ***
+### Previous: [R Packages](https://github.com/bcfgothenburg/VT20/wiki/ExpDesign-0:-Packages)
 ### Next: [Exploratory analysis](https://github.com/bcfgothenburg/VT20/wiki/ExpDesign-II:-Exploratory-Analysis)
 ### Home: [R programming](https://github.com/bcfgothenburg/VT20/wiki/R-programming)
