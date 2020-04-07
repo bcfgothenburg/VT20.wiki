@@ -85,3 +85,5 @@ ES.anova.oneway(data=tmp)
     ## Multiple R-squared:  0.007909,   Adjusted R-squared:  0.006614 
     ## F-statistic: 6.107 on 1 and 766 DF,  p-value: 0.01368
 ```
+
+10. How many samples would be needed to get a power of 80 %?
