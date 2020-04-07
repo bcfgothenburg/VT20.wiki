@@ -43,3 +43,35 @@ PL <- ...
     `points()` function together with the `type="l"` argument. You can
     also use the col argument to give the different lines different
     colors.
+
+### Multi-Dimensional summary plots
+
+#### Scatter Plots
+
+6.  Make a scatterplot of `Sepal.Width` and `Petal.Width` using the
+    `plot()` function. Remember that you can use the `$` sign to pick
+    out columns from a data frame.
+
+7.  To be able to distinguish the different species, add the `col`
+    argument with the `iris$Species` vector as input.
+
+#### Boxplots
+
+A boxplot can be used to compare summary statistics between a number of
+groups. The `boxplot()` function shows the mean, upper and lower 25% and
+the “extremes” (usually the min and max values unless there are
+outliers). The `boxplot()` function takes a data frame as input.
+
+8.  Create a boxplot to compare the numeric columns in `iris`. That is,
+    give a data frame with the first four columns from iris as input to
+    `boxplot()`.
+
+9.  Create a boxplot of the variable `Petal.Length` by `Species` by
+    using a formula similar to the one below, replace `x`, `y` and `df`
+    with suitable names.
+
+<!-- end list -->
+
+``` r
+boxplot(y~x, data=df)
+```
