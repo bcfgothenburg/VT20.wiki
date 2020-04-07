@@ -4,7 +4,7 @@
 
 2. Download the file *[exampledata_forRScripWritingExercise.txt](https://raw.githubusercontent.com/bcfgothenburg/VT19/master/exampledata_forRScripWritingExercise.txt)* and save it in your working directory.
 
-3. Open a new R script in RStudio and save it into your working directory.
+3. Open a new R script in RStudio and save it into your working directory. If you prefer to work with R Notebooks, this part of the exercise can be done equally well in a notebook.
 
 4. The first thing you should do with this script is to set the R working directory to be the folder you selected. Use the function `setwd()` to set your working directory.
 
