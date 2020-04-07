@@ -5,7 +5,7 @@ Why? Using loops in R is often not recommended. In R, looping is quite inefficie
 Our second script will therefore be a function that calculates standardized values of a vector and our third script will use that function to standardize the entire data at once.
 
 ## Write your own function
-1. Open a new R script file and save it as "myzscore.R". Since you will call this script from another script later on we recommend you to use an R *Script* and not an R *Notebook* for this part of the exercise.
+1. Open a new R script file and save it as "myzscore.R". Since you will call this script from another script in the next step we recommend you to use an R *Script* and not an R *Notebook* for this part of the exercise.
 
 2. Use the function `function()` to create your home made function `myzscore()`. All code that the function will run, should be written within curly brackets. Your function should take one vector called `x` as argument, and calculate the standardized values from it. You can copy your code from the previous script and adjust it so it standardizes `x` instead of `data[,i]`. Then use the `return()` function to define what your function should send back to you.
 
