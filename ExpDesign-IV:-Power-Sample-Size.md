@@ -53,3 +53,14 @@ ES.anova.oneway(data=tmp)
     test. Use significance level 0.05. How many degrees of freedom do we have in this case?
 
 8.  How many samples would you need for a 80 % power?
+
+### If you have time
+
+9.  We can also calculate power for a Linear Regression model. Below is
+    a summary of a Linear regression of the `PimaIndiansDiabetes`
+    dataset. Here the effect size is \`f2=R<sup>2/(1-R</sup>2).
+    
+    1.  Look at the summary of these results and calculate `f2`
+    2.  Use the `f2` value and calculate the power for this analysis.
+        The parameters `u` and `v` can also be found from the below
+        summary
