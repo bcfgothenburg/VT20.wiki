@@ -19,5 +19,5 @@
     groups and istruments).
 
 ***
-### Next: [Transformation](https://github.com/bcfgothenburg/VT20/wiki/ExpDesign-II:-Transformation) 
+### Next: [Exploratory analysis](https://github.com/bcfgothenburg/VT20/wiki/ExpDesign-II:-Exploratory-Analysis)
 ### Home: [R programming](https://github.com/bcfgothenburg/VT20/wiki/R-programming)
