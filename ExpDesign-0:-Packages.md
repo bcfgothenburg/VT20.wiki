@@ -17,3 +17,7 @@ if (!requireNamespace("BiocManager", quietly = TRUE))
 
 BiocManager::install("multtest")
 ```
+
+***
+### Next: [Randomization](https://github.com/bcfgothenburg/VT20/wiki/ExpDesign-I:-Randomization)
+### Home: [R programming](https://github.com/bcfgothenburg/VT20/wiki/R-programming)
