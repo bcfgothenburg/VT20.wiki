@@ -87,3 +87,8 @@ ES.anova.oneway(data=tmp)
 ```
 
 10. How many samples would be needed to get a power of 80 %?
+
+
+***
+### Prev: [Multiple Testing](https://github.com/bcfgothenburg/VT20/wiki/ExpDesign-III:-MultTest) 
+### Home: Home: [R programming](https://github.com/bcfgothenburg/VT20/wiki/R-programming) 
