@@ -22,3 +22,34 @@ the demo.
     sqrt(ssb/(sst - ssb))`. This can also be calculated using the
     function `ES.anova.oneway()` in the package `powerAnalysis`, install
     that package and run the below code:
+
+``` r
+tmp<-data.frame(x=ToothGrowth$len[ToothGrowth$dose==0.5],
+                y=ToothGrowth$len[ToothGrowth$dose==1],
+                z=ToothGrowth$len[ToothGrowth$dose==2])
+library(powerAnalysis)
+ES.anova.oneway(data=tmp)
+```
+
+4.  Use the effect size you just calculated together with the observed
+    sample size and calculate the power of the oneway anova, assuming a
+    significance level of 0.01.
+
+5.  How large groups would you need for power=85 %?
+
+### Chi-square test
+
+6.  For this test we used the dataset `survey` in the package `MASS`. We
+    can do a Chisquare test testing for association between the
+    variables `Exer` and `Sex`.
+    1.  First calculate the cell counts of the different combinations of
+        these two variables using the function `table()`.
+    2.  To calculate the effect size for this test you first need to
+        have the cell proportions instead of counts. How would you do
+        that?
+
+7.  Next, calculate the effect size using the function `ESw2()`, and use
+    this value as input for calculating the power for the chisquare
+    test. Use significance level 0.05. How many degrees of freedom do we have in this case?
+
+8.  How many samples would you need for a 80 % power?
