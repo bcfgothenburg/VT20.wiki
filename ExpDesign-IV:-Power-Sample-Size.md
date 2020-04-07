@@ -64,3 +64,23 @@ ES.anova.oneway(data=tmp)
     2.  Use the `f2` value and calculate the power for this analysis.
         The parameters `u` and `v` can also be found from the below
         summary
+
+
+    ## 
+    ## Call:
+    ## lm(formula = pressure ~ insulin, data = PimaIndiansDiabetes)
+    ## 
+    ## Residuals:
+    ##     Min      1Q  Median      3Q     Max 
+    ## -67.914  -6.005   2.086  10.086  54.086 
+    ## 
+    ## Coefficients:
+    ##              Estimate Std. Error t value Pr(>|t|)    
+    ## (Intercept) 67.913519   0.846905  80.190   <2e-16 ***
+    ## insulin      0.014937   0.006044   2.471   0.0137 *  
+    ## ---
+    ## Signif. codes:  0 '***' 0.001 '**' 0.01 '*' 0.05 '.' 0.1 ' ' 1
+    ## 
+    ## Residual standard error: 19.29 on 766 degrees of freedom
+    ## Multiple R-squared:  0.007909,   Adjusted R-squared:  0.006614 
+    ## F-statistic: 6.107 on 1 and 766 DF,  p-value: 0.01368
