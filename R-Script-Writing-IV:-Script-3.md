@@ -26,5 +26,6 @@ The `apply()` function takes for example a data frame or matrix as first argumen
 
 ***
 ### Next: [If you have time](https://github.com/bcfgothenburg/VT20/wiki/R-Script-Writing-V:-If-you-have-time) 
-### Previous: [Script 2](https://github.com/bcfgothenburg/VT20/wiki/R-Script-Writing-III:-Script-### Home: [R programming](https://github.com/bcfgothenburg/VT20/wiki/R-programming) 
-2) 
+### Previous: [Script 2](https://github.com/bcfgothenburg/VT20/wiki/R-Script-Writing-III:-Script-2) 
+### Home: [R programming](https://github.com/bcfgothenburg/VT20/wiki/R-programming) 
+
