@@ -17,3 +17,7 @@
     subjects to groups and instrument to minimize systematic errors.
     (Make sure to have a balanced design of assignments of treatment
     groups and istruments).
+
+***
+### Next: [Transformation](https://github.com/bcfgothenburg/VT20/wiki/ExpDesign-II:-Transformation) 
+### Home: [R programming](https://github.com/bcfgothenburg/VT20/wiki/R-programming)
