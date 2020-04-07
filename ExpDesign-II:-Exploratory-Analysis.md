@@ -1,7 +1,7 @@
+During this exercise we will work with the data set `iris`. This is
+    a data frame that is already installed and loaded into R.
 
-1.  During this exercise we will work with the data set `iris`. This is
-    a data frame that is already installed and loaded into R. Spend a
-    few minutes to get familiar with the `iris` data set using the
+1.  Spend a few minutes to get familiar with the `iris` data set using the
     `str()` function and the `summary()` function.
 
 ### One dimensional summary plots
