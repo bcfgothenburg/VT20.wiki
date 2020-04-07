@@ -75,3 +75,8 @@ outliers). The `boxplot()` function takes a data frame as input.
 ``` r
 boxplot(y~x, data=df)
 ```
+
+***
+### Prev: [Randomization](https://github.com/bcfgothenburg/VT20/wiki/ExpDesign-I:-Randomization) 
+### Next: [Multiple Testing](https://github.com/bcfgothenburg/VT20/wiki/ExpDesign-III:-MultTest)  
+### Home: [R programming](https://github.com/bcfgothenburg/VT20/wiki/R-programming) 
