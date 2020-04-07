@@ -65,7 +65,7 @@ ES.anova.oneway(data=tmp)
         The parameters `u` and `v` can also be found from the below
         summary
 
-
+```
     ## 
     ## Call:
     ## lm(formula = pressure ~ insulin, data = PimaIndiansDiabetes)
@@ -84,3 +84,4 @@ ES.anova.oneway(data=tmp)
     ## Residual standard error: 19.29 on 766 degrees of freedom
     ## Multiple R-squared:  0.007909,   Adjusted R-squared:  0.006614 
     ## F-statistic: 6.107 on 1 and 766 DF,  p-value: 0.01368
+```
