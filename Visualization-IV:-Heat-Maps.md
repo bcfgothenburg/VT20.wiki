@@ -30,3 +30,7 @@ download.file(url = "https://tinyurl.com/mine-data-csv",
 16. Now instead of using `ggplot` we will use another package for
     heatmaps, `pheatmap`. First install and load this package.
     1. Extract the columns with bacteria abundance from the original dataset, transpose the new matrix and transform the values with a `sqrt()`.
+
+    2. The new matrix has samples as columns and bacterias as rows. Now use the column `Sample.name` in the original data.frame to set the column names in the new matrix.
+
+    3. Create a heatmap of this new matrix using the function `pheatmap()`.  
