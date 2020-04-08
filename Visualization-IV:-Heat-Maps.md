@@ -37,3 +37,13 @@ download.file(url = "https://tinyurl.com/mine-data-csv",
 
     4. We might want to add some annotation to the plot. Create a data.frame with one column named `Depth` containing values from the column `Depth` in the original data.frame. Also set the rownames of your annotation data.frame to the values in the column `Sample.name`
     5. now make a new heatmap adding the column annotation using the `annotation_col` argument in `pheatmap()`.
+
+### Principal Component Analysis (PCA)
+
+17. Now we will do a PCA plot of the same data. To do that we need to
+    have bacterias columns and samples as rows, and still have the
+    `sqrt`-transformation
+
+    1. To start we need to calculate the principal components. This is done in a function called `prcomp()`. This function takes a numerical data frame as input. Calculate the prinicipal components for the numerical columns in the data using the `prcomp()` function. Store them in a variable called `pc`.
+
+    2. Plot your pc variable with the plot function. Set type="l". This plots the variances of the principal components. You can see that the variance is large for the first PC and decreases for every PC.
