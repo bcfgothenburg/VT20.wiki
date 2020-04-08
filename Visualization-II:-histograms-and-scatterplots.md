@@ -3,8 +3,9 @@
 4.  The `PimaIndians2` data set has nine columns, Use the `ggplot()`
     function with only the column `glucose` as input and make a histogram. Which geom do you
     need to make a histogram? 
-    1. make another histogram where you color the bars by diabetes status.
-    2. next, instead of a histogram, make a density plot using `geom_density`
+    1. make another histogram where you color the bars by diabetes status (using the aes `fill`). Within the `geom` for histogram, specify `alpha=0.3`, what happens when you do this?
+    2. next, instead of a histogram, make a density plot using `geom_density`, use the same setting for `alpha`.
+
 
 ## Scatterplots
 
