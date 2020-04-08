@@ -69,3 +69,8 @@ so far.
         need to convert the vector into a factor.
 
 20. Change the theme of the PCA plot to the black and white theme
+
+***
+### Next: [If you have time](https://github.com/bcfgothenburg/VT20/wiki/Visualization-VI:-If-you-have-time)
+### Previous: [Barplots & boxplots](https://github.com/bcfgothenburg/VT20/wiki/Visualization-III:-barplots-and-boxplots) 
+### Home: [R programming](https://github.com/bcfgothenburg/VT20/wiki/R-programming) 
