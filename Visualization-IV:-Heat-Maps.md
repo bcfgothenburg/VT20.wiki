@@ -21,3 +21,12 @@ download.file(url = "https://tinyurl.com/mine-data-csv",
     the format of the dataset from a wide to a long format. Instead of
     one column for each bacteria, we want one column with bacteria name
     and one column with the values of each measurement.
+
+15. Now we will make a heatmap using `ggplot`. For this we use the geom
+    `geom_tile`, put sample names on the x-axis and bacteria class on
+    the y-axis. Fill the tiles based on the abundance values.
+    1. The variable `Depth` has 3 different values. Now make the heatmap into a faceted using `facet_grid` 
+
+16. Now instead of using `ggplot` we will use another package for
+    heatmaps, `pheatmap`. First install and load this package.
+    1. Extract the columns with bacteria abundance from the original dataset, transpose the new matrix and transform the values with a `sqrt()`.
