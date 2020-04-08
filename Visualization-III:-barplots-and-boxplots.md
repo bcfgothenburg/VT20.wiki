@@ -16,3 +16,8 @@ A barplot is a staples diagram that shows the number of elements in different gr
     the diabetics to the glucose level of the non-diabetics, by using a
     Mann-Whitney or Wilcoxon test. Check the help of `geom_signif()` for
     details. Is there a significant difference between the groups?
+
+***
+### Next: [Heat Maps](https://github.com/bcfgothenburg/VT20/wiki/Visualization-IV:-Heat-Maps) 
+### Prev: [Histograms & Scatterplots](https://github.com/bcfgothenburg/VT20/wiki/Visualization-II:-hist-scatter) 
+### Home: [R programming](https://github.com/bcfgothenburg/VT20/wiki/R-programming) 
