@@ -34,3 +34,6 @@ download.file(url = "https://tinyurl.com/mine-data-csv",
     2. The new matrix has samples as columns and bacterias as rows. Now use the column `Sample.name` in the original data.frame to set the column names in the new matrix.
 
     3. Create a heatmap of this new matrix using the function `pheatmap()`.  
+
+    4. We might want to add some annotation to the plot. Create a data.frame with one column named `Depth` containing values from the column `Depth` in the original data.frame. Also set the rownames of your annotation data.frame to the values in the column `Sample.name`
+    5. now make a new heatmap adding the column annotation using the `annotation_col` argument in `pheatmap()`.
