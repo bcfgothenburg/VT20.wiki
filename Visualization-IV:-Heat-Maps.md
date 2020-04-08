@@ -67,3 +67,5 @@ so far.
     4.  To be able to distinguish the different depths, add the col
         aestetic with the `mine.data$Depth` vector as input, you might
         need to convert the vector into a factor.
+
+20. Change the theme of the PCA plot to the black and white theme
