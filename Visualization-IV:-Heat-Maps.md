@@ -38,6 +38,6 @@ download.file(url = "https://tinyurl.com/mine-data-csv",
 
 
 ***
-### Next: [If you have time](https://github.com/bcfgothenburg/VT20/wiki/Visualization-VI:-If-you-have-time)
+### Next: [Principal Component Analysis (PCA)](https://github.com/bcfgothenburg/VT20/wiki/Visualization-V:-PCA) 
 ### Previous: [Barplots & boxplots](https://github.com/bcfgothenburg/VT20/wiki/Visualization-III:-barplots-and-boxplots) 
 ### Home: [R programming](https://github.com/bcfgothenburg/VT20/wiki/R-programming) 
