@@ -41,7 +41,7 @@ download.file(url = "https://tinyurl.com/mine-data-csv",
 ### Principal Component Analysis (PCA)
 
 17. Now we will do a PCA plot of the same data. To do that we need to
-    have bacterias columns and samples as rows, and still have the
+    have bacterias as columns and samples as rows, and still have the
     `sqrt`-transformation
 
     1. To start we need to calculate the principal components. This is done in a function called `prcomp()`. This function takes a numerical data frame as input. Calculate the prinicipal components for the numerical columns in the data using the `prcomp()` function. Store them in a variable called `pc`.
