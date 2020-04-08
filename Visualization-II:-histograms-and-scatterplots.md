@@ -11,7 +11,7 @@
 
 5. Now make a scatterplot with `ggplot`, give the `aes()` function two vectors as argument instead: `glucose` on the x-axis and `pressure` on the y-axis.
 
-6. The plot function uses the column names from the data frame as labels for the axis. Usually you want to write something that is more informative here. Add the arguments xlab and ylab to your plot code, to set the labels to "Plasma Glucose Concentration" and "Diastolic blood pressure(mm Hg)" instead.
+6. The plot function uses the column names from the data frame as labels for the axis. Usually you want to write something that is more informative here. Add the arguments `xlab` and `ylab` to your plot code, to set the labels to "Plasma Glucose Concentration" and "Diastolic blood pressure(mm Hg)" instead.
 
 7. You can also add a title to the plot using the `ggtitle` layer. Add the layer `ggtitle()` to your plot code, to give your plot the header: "Scatter plot of Pima Indians data".
 
