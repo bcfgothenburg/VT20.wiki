@@ -10,4 +10,10 @@ to:
 
   * Install [Rtools](https://cran.r-project.org/bin/windows/Rtools/) (if you're using Windows) 
   * or Xcode from Mac App Store if you're using Mac OS
-  * Install a compiler and various development libraries
+  * Install a compiler and various development libraries if you're using Linux
+
+Then install the R package `devtools` followed by
+
+``` r
+devtools::install_github("r-rust/gifski")
+```
