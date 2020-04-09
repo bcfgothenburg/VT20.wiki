@@ -1,6 +1,6 @@
 ### Heatmaps
 
-12. In this exercise we will use another dataset. The code below will
+1. In this exercise we will use another dataset. The code below will
     create a folder called `data`, and download the dataset to that
     folder.
 
@@ -11,22 +11,21 @@ download.file(url = "https://tinyurl.com/mine-data-csv",
               destfile = "data/mine-data.csv")
 ```
 
-13. read the data into R using a suitable function. Check the properties
+2. read the data into R using a suitable function. Check the properties
     of the datasets using e.g. `str()`.
 
-14. Next, we will use the function `pivot_longer()`, included in the
+3. Next, we will use the function `pivot_longer()`, included in the
     `tidyr` package (and hence also the `tidyverse` package), to change
     the format of the dataset from a wide to a long format. Instead of
     one column for each bacteria, we want one column with bacteria name
     and one column with the values of each measurement.
 
-15. Now we will make a heatmap using `ggplot`. For this we use the geom
+4. Now we will make a heatmap using `ggplot`. For this we use the geom
     `geom_tile`, put sample names on the x-axis and bacteria class on
     the y-axis. Fill the tiles based on the abundance values.
     1. The variable `Depth` has 3 different values. Now make the heatmap into a faceted using `facet_grid` 
 
-16. Now instead of using `ggplot` we will use another package for
-    heatmaps, `pheatmap`. First install and load this package.
+5. Now instead of using `ggplot` we will use another package for heatmaps, `pheatmap`. First install and load this package.
     1. Extract the columns with bacteria abundance from the original dataset, transpose the new matrix and transform the values with a `sqrt()`.
 
     2. The new matrix has samples as columns and bacterias as rows. Now use the column `Sample.name` in the original data.frame to set the column names in the new matrix.
