@@ -1,4 +1,4 @@
-### Principal Component Analysis (PCA)
+## Principal Component Analysis (PCA)
 
 1. Now we will do a PCA plot of the same data. To do that we need to
     have bacterias as columns and samples as rows, and still have the
