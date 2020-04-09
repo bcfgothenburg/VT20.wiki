@@ -1,6 +1,6 @@
-### gganimate
+## gganimate
 
-#### packages
+### packages
 
 `gganimate` extends the grammar of graphics as implemented by ggplot2 to
 include animated graphics. For this exercise we will use the dataset in
@@ -20,7 +20,7 @@ Then install the R package `devtools` followed by installing and loading `gifski
 devtools::install_github("r-rust/gifski")
 ```
 
-#### figures
+### figures
 
 1. Have a look at the dataset so you know what it contains.
 
