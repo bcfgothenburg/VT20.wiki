@@ -31,4 +31,5 @@ devtools::install_github("r-rust/gifski")
     1. Change the x-axis so it has a log scale using ` scale_x_log10() `
     2. We can see that something is happening over time, but this plot is not so easy to read. Instead we can use `gganimate` to see how it changes over time. Add the layer `transition_time()` with `year` as input. Also change the facet to using `facet_wrap` with only `continent` as variable for faceting. The animation will take some time to generate.
     3. Now you see how the GDP and life expectancy changes over time, but we don't see which frame corresponds to which year. To do that we can add a label doing that using `labs()`, use `title = 'Year: {frame_time}'`, and also change the labels for x-axis and y-axis to 'GDP per capita' and 'life expectancy', respectively.
+    4. It would be nice to have some colors in the animation, in the `geom_point` layer add `alpha=0.7` for some transparancy and `show.legend = FALSE` to hide the color legend since there are so many countries.
 
