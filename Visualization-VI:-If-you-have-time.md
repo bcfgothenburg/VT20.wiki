@@ -20,6 +20,8 @@ Then install the R package `devtools` followed by installing and loading `gifski
 devtools::install_github("r-rust/gifski")
 ```
 
+#### figures
+
 21. Have a look at the dataset so you know what it contains.
 
 22. Make a ggplot with
