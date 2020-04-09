@@ -22,9 +22,9 @@ devtools::install_github("r-rust/gifski")
 
 #### figures
 
-21. Have a look at the dataset so you know what it contains.
+1. Have a look at the dataset so you know what it contains.
 
-22. Make a ggplot with
+2. Make a ggplot with
       - `GDP per capita` on the x-axis
       - `life expectacy` on the y-axis
       - point size by population
@@ -34,7 +34,7 @@ devtools::install_github("r-rust/gifski")
 
     2. It would be nice to have some colors in the animation using the aes color, also in the `geom_point` layer add `alpha=0.7` for some transparancy and `show.legend = FALSE` to hide the color legend since there are so many countries.
 
-23. We can see that something is happening over time, but this plot is
+3. We can see that something is happening over time, but this plot is
     not so easy to read. Instead we can use `gganimate` to see how it
     changes over time. Add the layer `transition_time()` with year as
     input. Also change the facet to using `facet_wrap` with only
