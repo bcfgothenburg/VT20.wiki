@@ -46,4 +46,7 @@ devtools::install_github("r-rust/gifski")
     3. We could also specify a color scale manually. The `gapminder` package also includes a predefined color scale called `country_colors`. Specify this color scale using `scale_colour_manual()`
 
 
+*** 
+### Prev: [Principal Component Analysis (PCA)](https://github.com/bcfgothenburg/VT20/wiki/Visualization-V:-PCA) 
+### Home: [R programming](https://github.com/bcfgothenburg/VT20/wiki/R-programming) 
 
