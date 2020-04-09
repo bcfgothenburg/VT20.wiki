@@ -1,6 +1,6 @@
 ## Histograms
 
-4.  The `PimaIndians2` data set has nine columns, Use the `ggplot()`
+1.  The `PimaIndians2` data set has nine columns, Use the `ggplot()`
     function with only the column `glucose` as input and make a histogram. Which geom do you
     need to make a histogram? 
     1. make another histogram where you color the bars by diabetes status (using the aes `fill`). Within the `geom` for histogram, specify `alpha=0.3`, what happens when you do this?
@@ -9,13 +9,13 @@
 
 ## Scatterplots
 
-5. Now make a scatterplot with `ggplot`, give the `aes()` function two vectors as argument instead: `glucose` on the x-axis and `pressure` on the y-axis.
+2. Now make a scatterplot with `ggplot`, give the `aes()` function two vectors as argument instead: `glucose` on the x-axis and `pressure` on the y-axis.
 
-6. The plot function uses the column names from the data frame as labels for the axis. Usually you want to write something that is more informative here. Add the arguments `xlab` and `ylab` to your plot code, to set the labels to "Plasma Glucose Concentration" and "Diastolic blood pressure(mm Hg)" instead.
+3. The plot function uses the column names from the data frame as labels for the axis. Usually you want to write something that is more informative here. Add the arguments `xlab` and `ylab` to your plot code, to set the labels to "Plasma Glucose Concentration" and "Diastolic blood pressure(mm Hg)" instead.
 
-7. You can also add a title to the plot using the `ggtitle` layer. Add the layer `ggtitle()` to your plot code, to give your plot the header: "Scatter plot of Pima Indians data".
+4. You can also add a title to the plot using the `ggtitle` layer. Add the layer `ggtitle()` to your plot code, to give your plot the header: "Scatter plot of Pima Indians data".
 
-8. Next, color the points by if the subjects have diabetes or not.
+5. Next, color the points by if the subjects have diabetes or not.
     1. Now instead of color by diabetes status, make the plot with facets 
 
 ***
