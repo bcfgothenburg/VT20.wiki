@@ -25,6 +25,8 @@ download.file(url = "https://tinyurl.com/mine-data-csv",
     the y-axis. Fill the tiles based on the abundance values.
     1. The variable `Depth` has 3 different values. Now make the heatmap into a faceted using `facet_grid` 
     2. In the faceted heatmap you see that you have some empty columns, because those don't have values in those groups. One way of only showing the columns that contain values is to add the parameters `scales = "free", space="free"` to the `facet_grid()` layer.
+    3. Make a transformation of the Abundance values by taking the square root, using the function `sqrt()`. Repeat the heatmap above by using the transformed values instead. 
+    4. Now also add the color scale in the heatmap using `scale_fill_gradient()`, define the parameters `low = "#FFFFFF", high = "#012345"` so the low values will be white and the high values will be dark blue.
 
 5. Now instead of using `ggplot` we will use another package for heatmaps, `pheatmap`. First install and load this package.
     1. Extract the columns with bacteria abundance from the original dataset, transpose the new matrix and transform the values with a `sqrt()`.
