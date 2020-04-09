@@ -8,6 +8,6 @@ In order to render the animations you also need the package `gifski`,
 this is a Github package. So if you have not already done so, you need
 to:
 
-    * Install [Rtools](https://cran.r-project.org/bin/windows/Rtools/) (if you're using Windows) 
-    * or Xcode from Mac App Store if you're using Mac OS
-    * Install a compiler and various development libraries
+  * Install [Rtools](https://cran.r-project.org/bin/windows/Rtools/) (if you're using Windows) 
+  * or Xcode from Mac App Store if you're using Mac OS
+  * Install a compiler and various development libraries
