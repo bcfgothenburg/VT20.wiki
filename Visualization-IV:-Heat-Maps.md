@@ -18,7 +18,7 @@ download.file(url = "https://tinyurl.com/mine-data-csv",
     `tidyr` package (and hence also the `tidyverse` package), to change
     the format of the dataset from a wide to a long format. Instead of
     one column for each bacteria, we want one column with bacteria name
-    and one column with the values of each measurement.
+    and one column with the values of each measurement. Check the R help or online resources for information on how this function is used.
 
 4. Now we will make a heatmap using `ggplot`. For this we use the geom
     `geom_tile`, put sample names on the x-axis and bacteria class on
