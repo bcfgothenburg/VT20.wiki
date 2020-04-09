@@ -1,3 +1,5 @@
+### Install packages
+
 1. In this exercise we will work mainly with the R package ggplot2. Start by installing and loading this package.
 
 2. During this exercise we will work with the data set
