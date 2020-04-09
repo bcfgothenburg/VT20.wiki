@@ -20,7 +20,7 @@ ggplot(PimaIndiansDiabetes2)
 
 what is created by this line of code?
 
-    2. Now add aesthetics for `glucose` for x and `pressure` for y, what changed?
+4. Now add aesthetics for `glucose` for x and `pressure` for y, what changed?
 
 ***
 ### Next: [Histograms & Scatterplots](https://github.com/bcfgothenburg/VT20/wiki/Visualization-II:-histograms-and-scatterplots) 
