@@ -62,3 +62,5 @@ mpg %>%
     geom_point() +
     geom_smooth(method="lm")
 ```
+
+Can you figure out what argument to `geom_smooth` is used to enable/disable the confidence interval? Hint: type `?geom_smooth` and read the help page.
