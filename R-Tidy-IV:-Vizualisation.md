@@ -35,7 +35,7 @@ mpg %>%
 	geom_point()
 ```
 
-**Q6)** Run a linear regression between engine displacement and highway miles per gallon using the lm function and store the results in the variable lfit 
+**Q6)** Run a linear regression between engine displacement and highway miles per gallon using the `lm` function and store the results in the variable `lfit` 
 
 ```
 lfit <- lm(mpg ~ hwy, data=mpg)
