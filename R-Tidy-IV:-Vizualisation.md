@@ -3,10 +3,10 @@ Load the tidyverse package by using the library function.
 
 **Q1)** Take a look at the pre-loaded dataset `mpg` by using the head function and the `str` function. How many observations and variables does mpg contain?
 
-Q2) Type `?mpg` in the R console to open its help page. What does the variables `drv` and `cty` stand for?
+**Q2)** Type `?mpg` in the R console to open its help page. What does the variables `drv` and `cty` stand for?
 
 
-Q3) Compute the mean and median city miles per gallon for the three different drive train types by filling in the dots below:
+**Q3)** Compute the mean and median city miles per gallon for the three different drive train types by filling in the dots below:
 
 ```
 mpg %>%
@@ -17,7 +17,7 @@ mpg %>%
 
 Does it look like the fuel consumptions differs between the drive train types?
 
-Q4) Create a boxplot that displays the drive train type vs city miles per gallon:
+**Q4)** Create a boxplot that displays the drive train type vs city miles per gallon:
 
 mpg %>%
 	ggplot(aes(x=..., y=...)) +
@@ -25,13 +25,13 @@ mpg %>%
 
 
 
-Q5) Create a scatter plot of engine displacement vs highway miles per gallon:
+**Q5)** Create a scatter plot of engine displacement vs highway miles per gallon:
 
 mpg %>%
 	ggplot(aes(x=..., y=...)) +
 	geom_point()
 
-Q6) Run a linear regression between engine displacement and highway miles per gallon using the lm function and store the results in the variable lfit 
+**Q6)** Run a linear regression between engine displacement and highway miles per gallon using the lm function and store the results in the variable lfit 
 
 lfit <- lm(mpg ~ hwy, data=mpg)
 
