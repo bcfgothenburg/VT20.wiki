@@ -1,6 +1,6 @@
 Load the tidyverse package by using the library function. 
 
-# Q1
+###  Q1
 Take a look at the pre-loaded dataset `mpg` by using the head function and the `str` function. How many observations and variables does mpg contain?
 
 Q2) Type `?mpg` in the R console to open its help page. What does the variables `drv` and `cty` stand for?
