@@ -7,9 +7,11 @@ Q2) Type `?mpg` in the R console to open its help page. What does the variables 
 
 Q3) Compute the mean and median city miles per gallon for the three different drive train types by filling in the dots below:
 
-`mpg %>%`
-	`group_by(...) %>%`
-	`summarise(mean_mpg = mean(...), median = median(...))`
+```
+mpg %>%
+	group_by(...) %>%
+	summarise(mean_mpg = mean(...), median = median(...))
+```
 
 
 Does it look like the fuel consumptions differs between the drive train types?
