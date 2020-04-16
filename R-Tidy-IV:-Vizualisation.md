@@ -33,6 +33,8 @@ mpg %>%
 
 **Q6)** Run a linear regression between engine displacement and highway miles per gallon using the lm function and store the results in the variable lfit 
 
+```
 lfit <- lm(mpg ~ hwy, data=mpg)
+```
 
-Q7) Load the package broom using the library function. If the package is missing you can install it using the install.package function.
+**Q7)** Load the package broom using the library function. If the package is missing you can install it using the install.package function.
