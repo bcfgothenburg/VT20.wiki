@@ -17,7 +17,7 @@ mpg %>%
 
 Does it look like the fuel consumptions differs between the drive train types?
 
-**E4)** Create a boxplot that displays the drive train type vs city miles per gallon:
+**E4)** Create a boxplot that displays the drive train type vs city miles per gallon by filling in the blanks:
 
 ```
 mpg %>%
