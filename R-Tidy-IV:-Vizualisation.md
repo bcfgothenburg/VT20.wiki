@@ -1,4 +1,4 @@
-Load the `tidyverse` package by using the `library` function. 
+Here you will learn how to create simple plots using ggplot2. Start by loading the `tidyverse` package by using the `library` function. 
 
 
 **E1)** Take a look at the pre-loaded dataset `mpg` by using the `head` function and the `str` function. How many observations and variables does mpg contain?
