@@ -6,7 +6,7 @@ Load the `tidyverse` package by using the `library` function.
 **E2)** Type `?mpg` in the R console to open its help page. What does the variables `drv` and `cty` stand for?
 
 
-**Q3)** Compute the mean and median city miles per gallon for the three different drive train types by filling in the dots below:
+**E3)** Compute the mean and median city miles per gallon for the three different drive train types by filling in the dots below:
 
 ```
 mpg %>%
