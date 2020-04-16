@@ -11,7 +11,7 @@ Here you will learn how to create simple plots using ggplot2. Start by loading t
 ```
 mpg %>%
    group_by(...) %>%
-   summarise(mean_mpg = mean(...), median = median(...))
+   summarise(mean_mpg = mean(...), median = median(cty))
 ```
 
 
