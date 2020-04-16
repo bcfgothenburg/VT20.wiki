@@ -43,4 +43,4 @@ lfit <- lm(mpg ~ hwy, data=mpg)
 
 Load the package `broom` using the `library` function. If the package is missing you can install it using the `install.package` function. Do not forget to load it.
 
-**E7)** Apply the `tidy` function 
+**E7)** Apply the `tidy` function to the `lfit` object with the argument `conf.int=TRUE` and store it in the variable `td.lmfit`.
