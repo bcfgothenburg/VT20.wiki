@@ -9,8 +9,8 @@ Q3) Compute the mean and median city miles per gallon for the three different dr
 
 ```
 mpg %>%
-	group_by(...) %>%
-	summarise(mean_mpg = mean(...), median = median(...))
+   group_by(...) %>%
+   summarise(mean_mpg = mean(...), median = median(...))
 ```
 
 
