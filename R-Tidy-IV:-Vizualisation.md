@@ -6,22 +6,22 @@ Here you will learn how to create simple plots using ggplot2. Start by loading t
 **E2)** Type `?mpg` in the R console to open its help page. What does the variables `drv` and `cty` stand for?
 
 
-**E3)** Compute the mean and median city miles per gallon for the three different drive train types by filling in the dots below:
+**E3)** Compute the mean and median highway miles per gallon for the three different drive train types by filling in the dots below:
 
 ```
 mpg %>%
    group_by(...) %>%
-   summarise(mean_mpg = mean(...), median = median(cty))
+   summarise(mean_mpg = mean(...), median = median(hwy))
 ```
 
 
 Does it look like the fuel consumptions differs between the drive train types?
 
-**E4)** Create a boxplot that displays the drive train type vs city miles per gallon by filling in the blanks:
+**E4)** Create a boxplot that displays the drive train type vs highway miles per gallon by filling in the blanks:
 
 ```
 mpg %>%
-    ggplot(aes(x=..., y=cty)) +
+    ggplot(aes(x=..., y=hwy)) +
     geom_boxplot()
 ```
 
@@ -31,14 +31,14 @@ Does the plot agree with what you saw when you computed the means?
 
 ```
 mpg %>%
-    ggplot(aes(x=..., y=...)) +
+    ggplot(aes(x=..., y=hwy)) +
     geom_point()
 ```
 
 **E6)** Run a linear regression between engine displacement and highway miles per gallon using the `lm` function and store the results in the variable `lfit` 
 
 ```
-lfit <- lm(... ~ ..., data=mpg)
+lfit <- lm(hwy ~ ..., data=mpg)
 ```
 
 Load the package `broom` using the `library` function. If the package is missing you can install it using the `install.package` function. Do not forget to load it.
