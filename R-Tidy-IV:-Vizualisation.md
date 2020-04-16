@@ -21,8 +21,8 @@ Does it look like the fuel consumptions differs between the drive train types?
 
 ```
 mpg %>%
-	ggplot(aes(x=..., y=...)) +
-	geom_boxplot()
+    ggplot(aes(x=..., y=...)) +
+    geom_boxplot()
 ```
 
 Does the plot agree with what you saw when you computed the means?
@@ -31,8 +31,8 @@ Does the plot agree with what you saw when you computed the means?
 
 ```
 mpg %>%
-	ggplot(aes(x=..., y=...)) +
-	geom_point()
+    ggplot(aes(x=..., y=...)) +
+    geom_point()
 ```
 
 **E6)** Run a linear regression between engine displacement and highway miles per gallon using the `lm` function and store the results in the variable `lfit` 
@@ -41,4 +41,6 @@ mpg %>%
 lfit <- lm(mpg ~ hwy, data=mpg)
 ```
 
-**E7)** Load the package `broom` using the `library` function. If the package is missing you can install it using the `install.package` function.
+Load the package `broom` using the `library` function. If the package is missing you can install it using the `install.package` function. Do not forget to load it.
+
+**E7)** Apply the `tidy` function 
