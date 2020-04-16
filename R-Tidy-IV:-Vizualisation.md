@@ -21,7 +21,7 @@ Does it look like the fuel consumptions differs between the drive train types?
 
 ```
 mpg %>%
-    ggplot(aes(x=..., y=...)) +
+    ggplot(aes(x=..., y=cty)) +
     geom_boxplot()
 ```
 
