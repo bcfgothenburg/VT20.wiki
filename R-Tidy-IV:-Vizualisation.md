@@ -19,17 +19,21 @@ Does it look like the fuel consumptions differs between the drive train types?
 
 **Q4)** Create a boxplot that displays the drive train type vs city miles per gallon:
 
+```
 mpg %>%
 	ggplot(aes(x=..., y=...)) +
 	geom_boxplot()
+```
 
 
 
 **Q5)** Create a scatter plot of engine displacement vs highway miles per gallon:
 
+```
 mpg %>%
 	ggplot(aes(x=..., y=...)) +
 	geom_point()
+```
 
 **Q6)** Run a linear regression between engine displacement and highway miles per gallon using the lm function and store the results in the variable lfit 
 
