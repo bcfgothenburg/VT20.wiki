@@ -41,4 +41,4 @@ mpg %>%
 lfit <- lm(mpg ~ hwy, data=mpg)
 ```
 
-**Q7)** Load the package broom using the library function. If the package is missing you can install it using the install.package function.
+**Q7)** Load the package `broom` using the `library` function. If the package is missing you can install it using the `install.package` function.
