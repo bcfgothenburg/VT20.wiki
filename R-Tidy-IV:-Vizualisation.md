@@ -54,7 +54,7 @@ mpg %>%
     geom_abline(intercept=td.lmfit$estimate[1], slope=td.lmfit$estimate[2], col="blue")
 ```
 
-One can also add a trend line using:
+One can also add a trend line by letting ggplot perform the linear fit under the hood by using the `geom_smooth()` layer function with the argument `method="lm"` 
 
 ```
 mpg %>%
