@@ -45,7 +45,7 @@ Load the package `broom` using the `library` function. If the package is missing
 
 **E7)** Apply the `tidy` function to the `lfit` object with the argument `conf.int=TRUE` and store it in the variable `td.lmfit`. Compare the output when you type `lfit`, `summary(lfit)` and `td.lmfit` fit in the R console. Note that the `td.lmfit` is a data frame from which you can easily extract the information you want.
 
-**E8)** `td.lmfit$estimate` contains the intercept and slope of the trend line. We can add a layer with the trend line to the previous scatter plot using the geom_abline() function:
+**E8)** `td.lmfit$estimate` contains the intercept and slope of the trend line. We can add a layer with the trend line to the previous scatter plot using the `geom_abline` function:
 
 ```
 mpg %>%
