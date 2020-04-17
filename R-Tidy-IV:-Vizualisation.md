@@ -1,5 +1,11 @@
-Here you will learn how to create simple plots using ggplot2. Start by loading the `tidyverse` package by using the `library` function. 
+# ggplot2
+The creator of ggplot2 describes ggplot2 as
 
+> ggplot2 is a system for declaratively creating graphics, based on The Grammar of Graphics. You provide the data, tell ggplot2 how to map variables to aesthetics, what graphical primitives to use, and it takes care of the details.
+
+In this part you learn how to create some simple plots using ggplot2. Start by loading the `tidyverse` and `broom` package by using the `library` function. 
+
+### Excercises
 
 **E1)** Take a look at the pre-loaded dataset `mpg` by using the `head` function and the `str` function. How many observations and variables does mpg contain?
 
@@ -64,3 +70,6 @@ mpg %>%
 ```
 
 Can you figure out what argument to `geom_smooth` is used to enable/disable the confidence interval? Hint: type `?geom_smooth` and read the help page.
+
+### Further reading
+Learn more at [https://r4ds.had.co.nz/data-visualisation.html](https://r4ds.had.co.nz/data-visualisation.html)
