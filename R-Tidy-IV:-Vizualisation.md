@@ -1,5 +1,5 @@
 # ggplot2
-The creator of ggplot2 describes ggplot2 as
+The creator of `ggplot2` describes `ggplot2` as
 
 > ggplot2 is a system for declaratively creating graphics, based on The Grammar of Graphics. You provide the data, tell ggplot2 how to map variables to aesthetics, what graphical primitives to use, and it takes care of the details.
 
@@ -73,3 +73,5 @@ Can you figure out what argument to `geom_smooth` is used to enable/disable the 
 
 ### Further reading
 Learn more at [https://r4ds.had.co.nz/data-visualisation.html](https://r4ds.had.co.nz/data-visualisation.html)
+
+_Developed by Jari Martikainen (2020)_
