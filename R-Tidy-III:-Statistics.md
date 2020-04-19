@@ -4,7 +4,7 @@ In this part you will learn how to tidy the output from statistical tests using 
 
 **E1)** Take a quick look at how the dataset looks by typing `head(mtcars)` and `?mtcars` in the R console.
 
-**E2)** Execute a t.test that tests if there is a difference in fuel consumption between transmission types
+**E2)** Execute a t.test that tests if there is a difference in fuel consumption between transmission types by filling in the blanks
 
 ```
 t.test(... ~ ..., data=mtcars)
