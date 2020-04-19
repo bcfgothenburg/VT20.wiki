@@ -39,7 +39,21 @@ lm(... ~ ..., data=mtcars) %>% tidy %>% select(term, estimate, p.value)
 
 What does the slope tell you? Is the relationship as you expected?
 
-Take home message: The `tidy` function from the `broom` package transforms the output from a statistical test to a standardized format which is easy to deal with.
+**E5)** Pipe the output from the `lm` function to the `glance` function
+
+```
+lm(... ~ ..., data=mtcars) %>% glance
+```
+
+and to the `glance` function
+
+```
+lm(... ~ ..., data=mtcars) %>% augment
+```
+
+Read the help pages by typing `?glance.lm` and `?augment.lm` in the R console in case you want to know what you are looking at.
+
+**Take home message**: The functions from the `broom` package transforms the output from a statistical test to a standardized format which is easy to deal with. The help pages for packages, functions and datasets are so helpful that they are used on a daily basis by most of us.
 
 ***
 ### Next: [Tidyverse: Vizualisation](https://github.com/bcfgothenburg/VT20/wiki/R-Tidy-IV:-Vizualisation) 
