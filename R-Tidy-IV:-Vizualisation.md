@@ -74,4 +74,8 @@ Can you figure out what argument to `geom_smooth` is used to enable/disable the 
 ### Further reading
 Learn more at [https://r4ds.had.co.nz/data-visualisation.html](https://r4ds.had.co.nz/data-visualisation.html)
 
+***
+
+### Home: [R programming](https://github.com/bcfgothenburg/VT20/wiki/R-programming) 
+
 _Developed by Jari Martikainen (2020)_
