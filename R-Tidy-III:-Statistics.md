@@ -24,4 +24,8 @@ t.test(... ~ ..., data=mtcars) %>% tidy %>% pull(p.value)
 
 **E3)** Repeat E2 and execute a non-parametric wilcoxon signed test instead of the t-test. Just replace the `t.test` with `wilcox.test` in E2. 
 
+***
+### Next: [Tidyverse: Vizualisation](https://github.com/bcfgothenburg/VT20/wiki/R-Tidy-IV:-Vizualisation) 
+### Home: [R programming](https://github.com/bcfgothenburg/VT20/wiki/R-programming) 
+
 _Developed by Jari Martikainen (2020)_
