@@ -29,3 +29,5 @@ Good Luck\!
   
 ### Next: [Tidyverse: Statistics](https://github.com/bcfgothenburg/VT20/wiki/R-Tidy-III:-Statistics) 
 ### Home: [R programming](https://github.com/bcfgothenburg/VT20/wiki/R-programming) 
+
+_Developed by Björn Andersson (2020)_
