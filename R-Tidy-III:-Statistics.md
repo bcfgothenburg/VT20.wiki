@@ -25,6 +25,20 @@ t.test(... ~ ..., data=mtcars) %>% tidy %>% pull(p.value)
 
 **E3)** Repeat E2 and execute a non-parametric wilcoxon signed test instead of the t-test. Just replace the `t.test` with `wilcox.test` in E2. 
 
+**E4)** How does engine size affect the fuel consumption? Run a linear regression between engine size (displacement) and the fuel consumption and pipe it to the tidy function
+
+```
+lm(... ~ ..., data=mtcars) %>% tidy
+```
+
+If you only want the term, estimate and p-value columns you can pipe it further to the `select` command
+
+```
+lm(... ~ ..., data=mtcars) %>% tidy %>% select(term, estimate, p.value)
+```
+
+Take home message: The `tidy` function from the `broom` package transforms the output from a statistical test to a standardized format which is easy to deal with.
+
 ***
 ### Next: [Tidyverse: Vizualisation](https://github.com/bcfgothenburg/VT20/wiki/R-Tidy-IV:-Vizualisation) 
 ### Home: [R programming](https://github.com/bcfgothenburg/VT20/wiki/R-programming) 
