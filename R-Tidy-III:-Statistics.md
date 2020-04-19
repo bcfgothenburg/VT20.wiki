@@ -37,6 +37,8 @@ If you only want the term, estimate and p-value columns you can pipe it further 
 lm(... ~ ..., data=mtcars) %>% tidy %>% select(term, estimate, p.value)
 ```
 
+What does the slope tell you? Is the relationship as you expected?
+
 Take home message: The `tidy` function from the `broom` package transforms the output from a statistical test to a standardized format which is easy to deal with.
 
 ***
