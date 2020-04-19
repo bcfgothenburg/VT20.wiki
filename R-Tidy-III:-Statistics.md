@@ -31,7 +31,7 @@ t.test(... ~ ..., data=mtcars) %>% tidy %>% pull(p.value)
 lm(... ~ ..., data=mtcars) %>% tidy
 ```
 
-If you only want the term, estimate and p-value columns you can pipe it further to the `select` command
+If you only want the term, estimate and p-value columns you can pipe it further to the `select` command and select precisely those columns
 
 ```
 lm(... ~ ..., data=mtcars) %>% tidy %>% select(term, estimate, p.value)
