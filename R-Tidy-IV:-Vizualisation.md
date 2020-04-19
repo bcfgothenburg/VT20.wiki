@@ -3,7 +3,7 @@ The creator of `ggplot2` describes `ggplot2` as
 
 > ggplot2 is a system for declaratively creating graphics, based on The Grammar of Graphics. You provide the data, tell ggplot2 how to map variables to aesthetics, what graphical primitives to use, and it takes care of the details.
 
-In this part you learn how to create some simple plots using ggplot2. Start by loading the `tidyverse` and `broom` package by using the `library` function. 
+In this part you learn how to create some simple plots using `ggplot2`. Start by loading the `tidyverse` and `broom` package by using the `library` function. 
 
 ### Excercises
 
