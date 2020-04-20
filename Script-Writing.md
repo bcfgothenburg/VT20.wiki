@@ -5,6 +5,6 @@
 * [If you have time](https://github.com/bcfgothenburg/VT20/wiki/R-Script-Writing-V:-If-you-have-time) 
 
 ***
-### Home: [R programming](https://github.com/bcfgothenburg/VT19/wiki/R-programming) 
+### Home: [R programming](https://github.com/bcfgothenburg/VT20/wiki/R-programming) 
 ***
 _Developed by Maria Nethander_
