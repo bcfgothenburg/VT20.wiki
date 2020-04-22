@@ -23,7 +23,7 @@ t.test(... ~ ..., data=mtcars) %>% tidy %>% pull(p.value)
 ```
 
 
-**E3)** Repeat E2 and execute a non-parametric wilcoxon signed test instead of the t-test. Just replace the `t.test` with `wilcox.test` in E2. 
+**E3)** Repeat E2 and execute a non-parametric wilcoxon rank-sum test instead of the t-test. Just replace the `t.test` with `wilcox.test` in E2. 
 
 **E4)** How does engine size affect the fuel consumption? Run a linear regression between engine size (displacement) and the fuel consumption and pipe it to the `tidy` function
 
