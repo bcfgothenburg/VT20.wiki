@@ -9,7 +9,7 @@ In this part you learn how to create some simple plots using `ggplot2`. Start by
 
 **E1)** Take a look at the pre-loaded dataset `mpg` by using the `head` function and the `str` function. How many observations and variables does mpg contain?
 
-**E2)** Type `?mpg` in the R console to open its help page. What does the variables `drv` and `cty` stand for?
+**E2)** Type `?mpg` in the R console to open its help page. What does the variables `drv` and `hwy` stand for?
 
 
 **E3)** Compute the mean and median highway miles per gallon for the three different drive train types by filling in the dots below:
