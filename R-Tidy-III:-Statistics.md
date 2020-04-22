@@ -45,7 +45,7 @@ What does the slope tell you? Is the relationship as you expected?
 lm(... ~ ..., data=mtcars) %>% glance
 ```
 
-and to the `glance` function
+and to the `augment` function
 
 ```
 lm(... ~ ..., data=mtcars) %>% augment
