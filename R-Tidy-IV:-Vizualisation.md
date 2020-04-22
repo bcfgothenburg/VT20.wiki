@@ -31,7 +31,7 @@ mpg %>%
     geom_boxplot()
 ```
 
-Does the plot agree with what you saw when you computed the means?
+Does the plot agree with what you saw when you computed the means in E3?
 
 **E5)** Create a scatter plot of engine displacement vs highway miles per gallon:
 
