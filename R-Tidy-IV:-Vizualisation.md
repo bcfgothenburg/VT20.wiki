@@ -17,7 +17,7 @@ In this part you learn how to create some simple plots using `ggplot2`. Start by
 ```
 mpg %>%
    group_by(...) %>%
-   summarise(mean_mpg = mean(...), median = median(hwy))
+   summarise(mean = mean(...), median = median(hwy))
 ```
 
 
