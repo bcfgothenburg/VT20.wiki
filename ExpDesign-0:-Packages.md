@@ -6,7 +6,7 @@ In these exercises we will work with a number of different packages.
     from CRAN using the `install.packages()` function. Remember that you
     need to use " " around the package name.
 2.  Another package is the `multtest` package, this package was
-    previously on CRAN, by now only available from Bioconductor, so to
+    previously on CRAN, but now only available from Bioconductor, so to
     install the package type
 
 <!-- end list -->
