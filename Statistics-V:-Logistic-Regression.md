@@ -11,7 +11,7 @@ For binary outcome we can use logistic regression which can be performed using t
 
 You can use a likelihood ratio test to test if the updated model is significantly better than the previous one. This is done by giving the two fitted models as argument to the `anova()` function, i.e. `anova(m1, m2, test="LRT")`.
 
-4. Use the `anova()` functio to test if `mod.g2` is significantly better than `mod.g1`.
+4. Use the `anova()` function to test if `mod.g2` is significantly better than `mod.g1`.
 
 The output from the `glm()` function gives effect estimates of log odds. Often we prefer to talk about odds ratio. Log odds can be translated to odds ratios as the exponent of log odds. To tranlate the output from the `glm()` function into odds ratios and confidence intervals we can use a function called `tidy()` in the `broom` package. 
 
