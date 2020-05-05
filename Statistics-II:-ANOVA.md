@@ -28,7 +28,7 @@ in the beginning, but a significance of supp in the 2-way anova**
    Hint: An easy way to test subsets of a data is to use the `filter` command in the `dplyr` package: 
 
    ```
-   t.test(..... %>% filter(dose==...))
+   t.test(....., data = my_data %>% filter(dose==...))
    ```
 
 
