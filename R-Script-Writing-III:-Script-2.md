@@ -14,4 +14,4 @@ Our second script will therefore be a function that calculates standardized valu
 ***
 ### Next: [Script 3](https://github.com/bcfgothenburg/VT20/wiki/R-Script-Writing-IV:-Script-3)
 ### Previous: [Script 1](https://github.com/bcfgothenburg/VT20/wiki/R-Script-Writing-II:-Script-1) 
-### Home: [R programming](https://github.com/bcfgothenburg/VT19/wiki/R-programming) 
+### Home: [R programming](https://github.com/bcfgothenburg/VT20/wiki/R-programming) 
